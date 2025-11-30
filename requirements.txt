@@ -1,0 +1,34 @@
+# TravelBuddy AI - Requirements
+# Google ADK and Gemini dependencies
+
+# Google Agent Development Kit (ADK)
+google-genai>=0.4.0
+
+# Google Generative AI
+google-generativeai>=0.8.0
+
+# Data validation and settings management
+pydantic>=2.0.0
+pydantic-settings>=2.0.0
+
+# Environment variables
+python-dotenv>=1.0.0
+
+# HTTP requests for APIs (MCP integration)
+requests>=2.31.0
+httpx>=0.25.0
+aiohttp>=3.9.0
+
+# Date/time handling
+python-dateutil>=2.8.2
+
+# Data processing
+pandas>=2.0.0
+
+# CLI enhancement
+rich>=13.0.0
+
+# Note: asyncio and sqlite3 are built into Python, no need to install
+
+# Optional: Web scraping (if needed)
+beautifulsoup4>=4.12.0
